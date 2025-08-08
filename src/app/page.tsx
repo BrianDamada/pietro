@@ -38,16 +38,16 @@ export default function Home() {
   };
 
   return (
-    <div className="w-[100vw] flex flex-col items-center">
+    <div className="w-[100vw] flex flex-col items-center bg-pink-300">
       <div className="w-full max-w-[920px] flex flex-col items-center min-h-[100vh]">
-        <header className="bg-[#b768b9ff] w-full flex justify-center items-center rounded-xl">
+        <header className="bg-[#b768b9ff] w-full flex justify-center items-center rounded-xl shadow-pink-950/35 shadow-md">
           <img
             src="/Logo Buffet.png"
             alt="PÉ DE ALGODÃO"
             className="w-[372px] mb-5"
           />
         </header>
-        <main className="w-full bg-[#b768b9ff] px-[5vw] pb-10 rounded-xl">
+        <main className="w-full bg-[#b768b9ff] px-[5vw] pb-10 rounded-xl shadow-pink-950/35 shadow-md">
           <form onSubmit={(e) => e.preventDefault()}>
             <div>
               {QuestionsList.map((quest, index) => (
@@ -65,7 +65,7 @@ export default function Home() {
             </div>
           </form>
         </main>
-        <div className="bg-pink-400 w-full px-[10vw] py-10 rounded-xl">
+        <div className="bg-pink-400 w-full px-[10vw] py-10 rounded-xl shadow-pink-950/35 shadow-md">
           <ChosenMenu
             selectedMenu={selectedMenu}
             setSelectedMenu={setSelectedMenu}
